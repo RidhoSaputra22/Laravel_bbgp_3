@@ -78,7 +78,7 @@
                               href="https://evaluasi.simbbgtksulsel.com/quiz/">Evaluasi</a></li>
 
                         <li class="nav-item {{ $menu == 'sekolah' ? 'active' : '' }}"><a class="nav-link"
-                              href="{{ route('user.data-sekolah') }}">Input Data Sekolah</a></li>
+                              href="https://guru-ai.simbbgtksulsel.com/login">Guru Ai</a></li>
 
                         <li class="nav-item {{ $menu == 'assessment-portal' ? 'active' : '' }}"><a class="nav-link"
                               href="https://evaluasi.simbbgtksulsel.com/assessment/auth">Assessment</a></li>
